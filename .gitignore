@@ -1,0 +1,17 @@
+# AI tools
+.agent/
+.claude/
+.cursor/
+.copilot/
+CLAUDE.md
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Secrets
+appsettings.*.json
+!appsettings.json
